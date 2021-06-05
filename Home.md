@@ -1,1 +1,1 @@
-Welcome to the Facerain Algorithm wiki!
+Welcome to the FacerAin Algorithm wiki!
