@@ -1,6 +1,5 @@
 모든 최단 경로를 구하는 문제에서 사용  
-`
-for(int k = 1; k <= N; k++){
+`for(int k = 1; k <= N; k++){
 		for(int i = 1; i <= N; i++){
 			for(int j = 1; j <= N; j++){
 				if(i==j){
@@ -15,5 +14,4 @@ for(int k = 1; k <= N; k++){
 				
 			}
 		}
-	}
-`
+	}`
