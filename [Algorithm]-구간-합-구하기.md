@@ -3,7 +3,7 @@
 ~~~
 sum_arr[b] - sum_arr[a-1]
 ~~~
-### 관련 문제 [구간 합 구하기 4](https://www.acmicpc.net/problem/11659)
+**관련 문제** [구간 합 구하기 4](https://www.acmicpc.net/problem/11659)
 
 # 세그먼트 트리
 TBA
