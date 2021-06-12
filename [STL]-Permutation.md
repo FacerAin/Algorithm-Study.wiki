@@ -12,5 +12,6 @@
 }
 `
 
-vector<bool>로 유용하게 활용 가능
+boolean vector로 유용하게 활용 가능  
+
 **[6603 로또](https://www.acmicpc.net/problem/6603)**
