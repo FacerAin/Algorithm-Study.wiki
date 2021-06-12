@@ -1,4 +1,3 @@
-`
 
 	do{
 
@@ -10,8 +9,8 @@
 
 	}while(next_permutation(v.begin(),v.end()));
 
-}
-`
+	}
+
 
 boolean vector로 유용하게 활용 가능  
 
